@@ -1,0 +1,422 @@
+/* header */
+#header {
+  background-color: var(--text-color);
+  color: var(--title-color);
+  font-size: 1.6rem;
+  height: 7rem;
+  padding: 2.5rem 0 0 0;
+  border-bottom: 1px solid var(--background-color);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.header-navbar {
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.header-navbar-list {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.header-navbar-item {
+  list-style: none;
+}
+.header-navbar-item-link {
+  text-decoration: none;
+  color: var(--title-color);
+  margin: 0 1.5rem;
+  position: relative;
+}
+.header-navbar-item-link::after {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: var(--primary-color);
+  bottom: -5px;
+  left: 0;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease-out;
+}
+.header-navbar-item-link:hover::after {
+  transform: scaleX(1);
+}
+.header-navbar-item-link:hover {
+  color: var(--primary-color);
+}
+/* menu con */
+.header-navbar-sub-item {
+  list-style: none;
+  position: absolute;
+  width: 18rem;
+  background-color: var(--text-color);
+  top: 5rem;
+  left: 15rem;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 1px;
+  display: none;
+}
+.header-navbar-sub-item-link {
+  text-decoration: none;
+  color: var(--title-color);
+  border-bottom: 1px solid var(--background-color);
+  display: block;
+  line-height: 1.6;
+  font-size: 1.6rem;
+  margin: 0 1.5rem;
+  position: relative;
+}
+.header-navbar-sub-item-link:last-child {
+  border-bottom: none;
+}
+.header-navbar-item:hover .header-navbar-sub-item {
+  display: block;
+}
+.header-navbar-sub-item::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 0;
+  width: 100%;
+  height: 12px;
+  background: transparent;
+}
+.header-navbar-sub-item-link:hover {
+  color: var(--primary-color);
+}
+
+.header-navbar-item--separate {
+  border-left: 1px solid var(--title-color);
+}
+/* body */
+/* banner: phần giới thiệu ban đầu */
+.banner {
+  width: 100%;
+  margin-bottom: 2rem;
+  background: url(https://media.vneconomy.vn/images/upload//2025/06/255409f6e2-4fe8-41f1-8a1b-c2c8d579b1c6.jpg)
+    no-repeat center;
+  background-size: cover;
+  height: 70rem;
+  overflow: hidden;
+}
+.banner-content {
+  color: var(--text-color);
+  display: block;
+  width: 50%;
+  height: 100%;
+  float: right;
+  text-align: left;
+  padding: 20rem 4rem;
+  margin-top: 10rem;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  overflow: hidden;
+  line-height: 1;
+}
+.banner-title {
+  font-size: 7rem;
+  font-weight: 600;
+  padding-top: 3.5rem;
+  padding-bottom: 2rem;
+}
+.banner-desc {
+  font-size: 3rem;
+}
+/* phần giới thiệu */
+.introduce {
+  padding: 2rem;
+}
+.introduce-heading {
+  font-size: 3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-align: center;
+  line-height: 1.2;
+  margin-right: -200px;
+}
+.introduce-title {
+  font-size: 2.4rem;
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.introduce-subtitle {
+  color: var(--title-color);
+  text-align: center;
+  margin-bottom: 4rem;
+}
+.introduce-list {
+}
+.introduce-item-wrap {
+}
+.introduce-item {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+.introduce-item-img {
+  width: 90%;
+  height: 25rem;
+  border-radius: 20px;
+  margin-bottom: 2rem;
+  object-fit: cover;
+  transition: transform 0.4s ease-out;
+  border: 1px solid var(--background-color);
+}
+.introduce-item-img:hover {
+  transform: scale(1.1);
+}
+.introduce-item-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: var(--title-color);
+}
+.introduce-item-title:hover {
+  color: var(--primary-color);
+}
+.introduce-item-bonus {
+  margin-top: 2rem;
+  cursor: pointer;
+  font-size: 1.6rem;
+  color: var(--sub-text-color);
+}
+.introduce-item-bonus:hover {
+  color: var(--primary-color);
+}
+.pagination {
+  text-align: center;
+  margin-bottom: 4rem;
+  padding: 0 2rem;
+  margin-left: 11rem;
+  margin-top: -1.5rem;
+}
+
+.pagination-list {
+}
+.pagination-item {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  background-color: var(--background-color);
+  border: 1px solid var(--title-color);
+  margin: 0 0.5rem;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.pagination-item--active {
+  background-color: var(--primary-color);
+  color: #fff;
+  border-color: var(--primary-color);
+}
+.pagination-item:hover {
+  background-color: var(--primary-color);
+  color: #fff;
+  border-color: var(--primary-color);
+}
+.pagination-item-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* food */
+.grid--food {
+  background-image: url(https://8154.matbao.website/wp-content/uploads/2025/01/category_bg_1.png);
+  background-size: cover;
+  background-position: center;
+}
+/* location */
+.introduce-location {
+  margin-bottom: 10rem;
+}
+.introduce-location-content {
+  padding: 2rem;
+}
+.introduce-location-title {
+  font-size: 2.4rem;
+  font-weight: 600;
+  color: var(--title-color);
+  margin-bottom: 1rem;
+}
+.introduce-location-desc {
+  font-size: 1.6rem;
+  color: var(--sub-text-color);
+  margin-bottom: 2rem;
+}
+.introduce-location-img {
+  width: 100%;
+  position: relative;
+  border-radius: 20px;
+  transform: skewX(-12deg);
+}
+.introduce-location-bg {
+  position: absolute;
+  top: 30px;
+  left: -15px;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  background: var(--secondary-color);
+  transform: skewX(0);
+  z-index: 0;
+}
+.introduce-location-img--item {
+  width: 90%;
+  height: 35rem;
+  border-radius: 20px;
+  object-fit: cover;
+  border: 1px solid var(--background-color);
+  transform: skewX(3deg);
+  position: relative;
+  z-index: 2;
+  transition: transform 0.4s ease-out;
+}
+.introduce-location-img--item:hover {
+  transform: scale(1.1) skewX(3deg);
+}
+/* phần tin tức */
+.grid--news {
+  background-color: var(--secondary-color);
+  padding: 4rem;
+}
+.grid--news .introduce-heading {
+  float: left;
+  margin-left: 1rem;
+}
+.grid--news .introduce-title,
+.grid--news .introduce-subtitle {
+  text-align: left;
+}
+.introduce-news {
+  margin-bottom: 10rem;
+}
+.introduce-news .introduce-item-img {
+  height: 35rem;
+}
+.introduce-news .introduce-item-title {
+  line-height: 1.6;
+  text-align: left;
+  width: 90%;
+  padding: 0 2.5rem;
+}
+.date-time {
+  font-size: 1.4rem;
+  color: var(--sub-text-color);
+  margin-bottom: 1rem;
+  text-align: left;
+  margin-left: 2.5rem;
+}
+.time-separate {
+  margin: 0 1rem;
+  border-left: 1px solid var(--title-color);
+  padding-left: 1rem;
+}
+.introduce-news .btn {
+  float: left;
+  margin-left: 2.5rem;
+}
+.introduce-news .bi {
+  color: var(--title-color);
+  margin-left: 0.5rem;
+}
+/* footer */
+#footer {
+  background-color: var(--title-color);
+  padding: 4rem 0 1rem 4rem;
+}
+.footer-content-wrap {
+  border-top: 1px solid var(--background-color);
+  margin-top: 4rem;
+}
+.grid__row.footer-content-wrap {
+  padding: 0;
+}
+.footer-content {
+  display: block;
+  text-align: center;
+  color: var(--background-color);
+  font-size: 1.6rem;
+  padding: 2rem 0;
+}
+.footer-content-credit {
+  margin: 0 10px;
+}
+.footer-separate {
+  border-left: 1px solid var(--text-color);
+  padding-left: 10px;
+}
+.footer-contact-social {
+  font-size: 1.6rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  color: var(--text-color);
+  line-height: 1.4;
+}
+.footer-social-icons {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.footer-social-icons a {
+  text-decoration: none;
+  color: var(--text-color);
+  margin: 0 1rem;
+  line-height: 1.8;
+}
+.footer-contact-item:hover,
+.footer-social-icon:hover {
+  color: var(--primary-color);
+  transform: translateX(7px);
+  transition: transform 0.4s ease;
+  cursor: pointer;
+}
+.footer-social-icon i {
+  margin-right: 1.5rem;
+}
+
+.footer-newsletter {
+  margin-top: 2rem;
+}
+.footer-newsletter-title {
+  font-size: 1.8rem;
+  color: var(--text-color);
+  margin-bottom: 1rem;
+}
+.footer-contact-item {
+  line-height: 1.8;
+}
+.footer-newsletter-form {
+  display: flex;
+  align-items: center;
+}
+.footer-newsletter-input {
+  background-color: var(--background-color);
+  flex: 1;
+  padding: 0.8rem 1rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.6rem;
+  outline: none;
+}
+.footer-newsletter-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.footer-newsletter-btn {
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+}
+.footer-follow-title,
+.footer-contact-title {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
